@@ -118,6 +118,10 @@
         color: #636e72;
       }
 
+      .crisis-content {
+        padding: 30px;
+      }
+
       .key-metrics {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -305,6 +309,84 @@
       .risk-indicator {
         color: #ff6b6b;
         font-weight: bold;
+      }
+
+      /* Some small styles used inside crisis slide */
+      .impact-metrics {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+        margin: 15px 0;
+      }
+      .impact-card {
+        background: #fff;
+        border: 1px solid #dee2e6;
+        padding: 15px;
+        border-radius: 8px;
+      }
+      .impact-value {
+        font-weight: bold;
+        font-size: 20px;
+        color: #2d3436;
+      }
+      .impact-label {
+        font-size: 13px;
+        color: #636e72;
+        margin-top: 6px;
+      }
+      .context-box {
+        margin-top: 15px;
+        background: #f1f3f5;
+        padding: 12px;
+        border-radius: 8px;
+        border-left: 4px solid #34495e;
+      }
+      .urgent-tag {
+        display: inline-block;
+        background: #e74c3c;
+        color: #fff;
+        padding: 4px 10px;
+        border-radius: 12px;
+        margin-left: 10px;
+        font-size: 12px;
+        vertical-align: middle;
+      }
+      .action-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+      }
+      .action-card {
+        background: #fff;
+        border: 1px solid #dee2e6;
+        padding: 15px;
+        border-radius: 8px;
+      }
+      .success-metric {
+        color: #00b894;
+        font-weight: bold;
+      }
+      .warning-metric {
+        color: #e67e22;
+        font-weight: bold;
+        margin-left: 8px;
+      }
+      .timeline {
+        display: grid;
+        gap: 12px;
+        margin-top: 10px;
+      }
+      .timeline-dot {
+        display: inline-block;
+        width: 28px;
+        height: 28px;
+        background: #667eea;
+        color: #fff;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 28px;
+        margin-right: 8px;
       }
     </style>
   </head>
@@ -953,7 +1035,422 @@
         </div>
       </div>
 
-      <!-- Slide 6: Stakeholder Decision Support Systems -->
+      <!-- Slide 6: Crisis Management Brief (moved here as requested) -->
+      <div class="slide">
+        <div class="slide-header">
+          <h1>Crisis Management: Distributor Credit Terms</h1>
+          <p class="subtitle">Emergency Response to 30% Order Reduction</p>
+        </div>
+        <div class="crisis-content">
+          <!-- Situation Overview -->
+          <div class="situation-overview">
+            <h2>Critical Situation Assessment</h2>
+            <p>
+              <strong>Trigger Event:</strong> ACI's largest distributor has
+              reduced orders by 30% citing unfavorable credit terms amid
+              Bangladesh's current liquidity crisis. This occurs in a
+              challenging macroeconomic environment with banking sector stress,
+              high interest rates (13-15%), and working capital constraints
+              affecting the entire FMCG distribution network.
+            </p>
+
+            <div class="impact-metrics">
+              <div class="impact-card">
+                <div class="impact-value">৳12M</div>
+                <div class="impact-label">Monthly Revenue at Risk</div>
+              </div>
+              <div class="impact-card">
+                <div class="impact-value">15%</div>
+                <div class="impact-label">Market Share Exposure</div>
+              </div>
+              <div class="impact-card">
+                <div class="impact-value">45 Days</div>
+                <div class="impact-label">Current Credit Terms</div>
+              </div>
+              <div class="impact-card">
+                <div class="impact-value">3-5%</div>
+                <div class="impact-label">Cascade Risk</div>
+              </div>
+            </div>
+
+            <div class="context-box">
+              <strong>Market Context:</strong> Bangladesh's banking sector faces
+              capital adequacy ratio of just 3.08% (vs 10% required), with 20
+              banks reporting ৳1.18 lakh crore capital shortfall. Interest rates
+              have surged, making working capital financing expensive for
+              distributors. Exchange rate volatility adds 15-20% to import
+              costs, squeezing distributor margins further.
+            </div>
+          </div>
+
+          <!-- Immediate Response Strategy -->
+          <div class="action-section">
+            <h2>
+              Phase 1: Immediate Response (0-72 Hours)
+              <span class="urgent-tag">ACTION NOW</span>
+            </h2>
+
+            <div class="immediate-actions">
+              <h3>Emergency Response Team Activation</h3>
+              <ul>
+                <li>
+                  <strong>Hour 0-4:</strong> Convene crisis team (CEO, CFO,
+                  Sales Director, Credit Manager)
+                </li>
+                <li>
+                  <strong>Hour 4-12:</strong> Direct CEO/Sales Director
+                  engagement with distributor's top management
+                </li>
+                <li>
+                  <strong>Hour 12-24:</strong> Conduct rapid financial health
+                  assessment of distributor
+                </li>
+                <li>
+                  <strong>Day 2:</strong> Present emergency bridging proposal
+                  with immediate relief measures
+                </li>
+                <li>
+                  <strong>Day 3:</strong> Document agreement and begin
+                  implementation
+                </li>
+              </ul>
+            </div>
+
+            <div class="action-grid">
+              <div class="action-card">
+                <h3>Emergency Credit Package</h3>
+                <ul>
+                  <li>
+                    <strong>Extend terms to 60 days</strong> (from 45) for next
+                    3 months
+                  </li>
+                  <li>
+                    <strong>Waive late payment penalties</strong> for
+                    outstanding dues
+                  </li>
+                  <li>
+                    <strong>Offer 2% early payment discount</strong> for 15-day
+                    settlement
+                  </li>
+                  <li>
+                    <strong>Create ৳5M emergency credit line</strong> at 0%
+                    interest
+                  </li>
+                </ul>
+                <p style="margin-top: 10px">
+                  <span class="success-metric">Expected Result:</span> Restore
+                  50% of lost orders immediately
+                </p>
+              </div>
+              <div class="action-card">
+                <h3>Performance Incentives</h3>
+                <ul>
+                  <li>
+                    <strong>Volume rebate:</strong> 3% on achieving 80% of
+                    previous volume
+                  </li>
+                  <li>
+                    <strong>Growth bonus:</strong> 5% on incremental sales above
+                    baseline
+                  </li>
+                  <li>
+                    <strong>Exclusive territory rights</strong> for
+                    top-performing SKUs
+                  </li>
+                  <li>
+                    <strong>Priority access</strong> to new product launches
+                  </li>
+                </ul>
+                <p style="margin-top: 10px">
+                  <span class="success-metric">Expected Result:</span> Motivate
+                  aggressive sales push
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Short-term Stabilization -->
+          <div class="action-section">
+            <h2>Phase 2: Short-term Stabilization (1-4 Weeks)</h2>
+
+            <div class="financial-solution">
+              <h3>Innovative Financing Solutions</h3>
+              <div class="action-grid">
+                <div class="action-card">
+                  <h3>Supply Chain Financing Program</h3>
+                  <ul>
+                    <li>
+                      Partner with <strong>BRAC Bank or City Bank</strong> for
+                      distributor financing
+                    </li>
+                    <li>ACI guarantees 30% of credit exposure</li>
+                    <li>
+                      Reduced interest rate:
+                      <strong>10% vs market 13-15%</strong>
+                    </li>
+                    <li>
+                      Invoice discounting facility up to <strong>৳20M</strong>
+                    </li>
+                  </ul>
+                </div>
+                <div class="action-card">
+                  <h3>Inventory Financing Model</h3>
+                  <ul>
+                    <li>
+                      <strong>Consignment stock</strong> for fast-moving SKUs
+                    </li>
+                    <li>
+                      <strong>Pay-as-you-sell</strong> model for 30% of
+                      inventory
+                    </li>
+                    <li>
+                      <strong>Warehouse receipt financing</strong> through banks
+                    </li>
+                    <li>
+                      <strong>Digital payment integration</strong> for faster
+                      settlements
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="risk-mitigation">
+              <h3>Risk Mitigation Measures</h3>
+              <ul>
+                <li>
+                  <strong>Daily credit monitoring dashboard:</strong> Track
+                  payment patterns, order velocity, market feedback
+                </li>
+                <li>
+                  <strong>Collateral adjustment:</strong> Accept property
+                  documents or post-dated checks as security
+                </li>
+                <li>
+                  <strong>Insurance coverage:</strong> Trade credit insurance
+                  for 70% of exposure through Sadharan Bima
+                </li>
+                <li>
+                  <strong>Gradual exposure increase:</strong> Link credit limit
+                  to payment performance scorecard
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Long-term Strategic Solutions -->
+          <div class="action-section">
+            <h2>Phase 3: Strategic Transformation (1-6 Months)</h2>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot">1</div>
+                <strong>Month 1-2</strong>
+                <p>Digital Integration</p>
+                <ul style="text-align: left; font-size: 13px">
+                  <li>B2B e-commerce platform</li>
+                  <li>Automated credit scoring</li>
+                  <li>Real-time inventory visibility</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot">2</div>
+                <strong>Month 3-4</strong>
+                <p>Partnership Model</p>
+                <ul style="text-align: left; font-size: 13px">
+                  <li>Joint business planning</li>
+                  <li>Shared logistics costs</li>
+                  <li>Co-investment in retail</li>
+                </ul>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot">3</div>
+                <strong>Month 5-6</strong>
+                <p>Sustainable Framework</p>
+                <ul style="text-align: left; font-size: 13px">
+                  <li>Dynamic credit algorithm</li>
+                  <li>Blockchain-based contracts</li>
+                  <li>Predictive risk modeling</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="action-grid">
+              <div class="action-card">
+                <h3>Strategic Partnership Evolution</h3>
+                <ul>
+                  <li>
+                    <strong>Equity participation:</strong> Offer 5% stake in
+                    distribution subsidiary
+                  </li>
+                  <li>
+                    <strong>Profit sharing model:</strong> 70-30 split on agreed
+                    categories
+                  </li>
+                  <li>
+                    <strong>Joint venture</strong> for rural market penetration
+                  </li>
+                  <li>
+                    <strong>Technology sharing:</strong> Provide ERP/CRM access
+                  </li>
+                  <li>
+                    <strong>Exclusive brand rights</strong> for specific regions
+                  </li>
+                </ul>
+              </div>
+              <div class="action-card">
+                <h3>Innovation & Differentiation</h3>
+                <ul>
+                  <li>
+                    <strong>AI-powered credit scoring:</strong> Real-time limit
+                    adjustments
+                  </li>
+                  <li>
+                    <strong>Blockchain smart contracts:</strong> Automated
+                    payment triggers
+                  </li>
+                  <li>
+                    <strong>IoT inventory tracking:</strong> Predictive
+                    restocking
+                  </li>
+                  <li>
+                    <strong>Mobile app:</strong> Self-service credit management
+                  </li>
+                  <li>
+                    <strong>Gamification:</strong> Rewards for payment
+                    performance
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Success Metrics & Monitoring -->
+          <div class="decision-box">
+            <h3>Success Metrics & Monitoring Framework</h3>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+                margin-top: 15px;
+              "
+            >
+              <div>
+                <h4>Key Performance Indicators</h4>
+                <ul style="margin: 0; padding-left: 20px">
+                  <li>
+                    Order volume recovery:
+                    <span class="highlight">Target 90% in 30 days</span>
+                  </li>
+                  <li>
+                    Payment cycle:
+                    <span class="highlight">Reduce from 45 to 35 days</span>
+                  </li>
+                  <li>
+                    Credit utilization:
+                    <span class="highlight">Maintain at 75-85%</span>
+                  </li>
+                  <li>
+                    Distributor ROI:
+                    <span class="highlight">Improve by 15%</span>
+                  </li>
+                  <li>
+                    Market share retention:
+                    <span class="highlight">Defend 95%</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4>Risk Indicators to Monitor</h4>
+                <ul style="margin: 0; padding-left: 20px">
+                  <li>
+                    Days Sales Outstanding (DSO)
+                    <span class="warning-metric">> 50 days</span>
+                  </li>
+                  <li>
+                    Order frequency decline
+                    <span class="warning-metric">> 20%</span>
+                  </li>
+                  <li>
+                    Credit limit breaches
+                    <span class="warning-metric">> 3 times/month</span>
+                  </li>
+                  <li>Competitor activity increase in territory</li>
+                  <li>Negative market feedback frequency</li>
+                </ul>
+              </div>
+            </div>
+
+            <div
+              style="
+                margin-top: 20px;
+                padding-top: 15px;
+                border-top: 1px solid #34495e;
+              "
+            >
+              <h4>Executive Decision Points</h4>
+              <p><strong>Immediate Approval Required:</strong></p>
+              <ul style="margin: 10px 0; padding-left: 20px">
+                <li>৳5M emergency credit facility allocation</li>
+                <li>Authority to extend payment terms to 60 days</li>
+                <li>Budget for 3-5% volume rebates (৳1.5M monthly impact)</li>
+                <li>
+                  Partnership with financial institution for supply chain
+                  financing
+                </li>
+              </ul>
+              <p style="margin-top: 15px">
+                <strong>Board Escalation Trigger:</strong> If distributor
+                relationship cannot be stabilized within 30 days or if contagion
+                spreads to other top-5 distributors, escalate to board for
+                strategic review of entire distribution model.
+              </p>
+            </div>
+          </div>
+
+          <!-- Alternative Contingency -->
+          <div
+            class="risk-mitigation"
+            style="
+              background: #fff3cd;
+              border-left-color: #ffc107;
+              margin-top: 25px;
+            "
+          >
+            <h3>Contingency Plan: If Relationship Cannot Be Salvaged</h3>
+            <ul>
+              <li>
+                <strong>Week 1:</strong> Identify and qualify 3 alternative
+                distributors in the territory
+              </li>
+              <li>
+                <strong>Week 2:</strong> Begin parallel negotiations with
+                competitive credit terms
+              </li>
+              <li>
+                <strong>Week 3:</strong> Gradual inventory reallocation to
+                minimize stockouts
+              </li>
+              <li>
+                <strong>Week 4:</strong> Launch direct-to-retail pilot in top
+                20% outlets
+              </li>
+              <li>
+                <strong>Month 2:</strong> Full transition with minimum 80%
+                coverage maintained
+              </li>
+            </ul>
+            <p style="margin-top: 15px">
+              <strong>Investment Required:</strong> ৳8M for direct distribution
+              setup + ৳3M for new distributor incentives =
+              <span class="warning-metric">৳11M total contingency budget</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 7: Stakeholder Decision Support Systems (used to be 6) -->
       <div class="slide">
         <div class="slide-header">
           <h1>Stakeholder Decision Support Delivery</h1>
@@ -1180,7 +1677,7 @@
         </div>
       </div>
 
-      <!-- Slide 7: Implementation Roadmap -->
+      <!-- Slide 8: Implementation Roadmap (used to be 7) -->
       <div class="slide">
         <div class="slide-header">
           <h1>Implementation Roadmap & Success Framework</h1>
@@ -1327,7 +1824,7 @@
         <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)">
           ← Previous
         </button>
-        <span class="slide-indicator" id="slideIndicator">Slide 1 of 7</span>
+        <span class="slide-indicator" id="slideIndicator">Slide 1 of 1</span>
         <button class="nav-btn" id="nextBtn" onclick="changeSlide(1)">
           Next →
         </button>
@@ -1336,32 +1833,39 @@
 
     <script>
       let currentSlide = 1;
-      const totalSlides = 7;
 
       function showSlide(n) {
         const slides = document.getElementsByClassName("slide");
+        const totalSlides = slides.length;
         const prevBtn = document.getElementById("prevBtn");
         const nextBtn = document.getElementById("nextBtn");
         const indicator = document.getElementById("slideIndicator");
 
-        if (n > totalSlides) currentSlide = totalSlides;
-        if (n < 1) currentSlide = 1;
+        // clamp n into valid range and set currentSlide
+        if (n > totalSlides) {
+          currentSlide = totalSlides;
+        } else if (n < 1) {
+          currentSlide = 1;
+        } else {
+          currentSlide = n;
+        }
 
+        // hide all slides
         for (let i = 0; i < slides.length; i++) {
           slides[i].classList.remove("active");
         }
 
+        // show current slide
         slides[currentSlide - 1].classList.add("active");
 
-        indicator.textContent = `Slide ${currentSlide} of 7`;
-
+        // update indicator and buttons
+        indicator.textContent = `Slide ${currentSlide} of ${totalSlides}`;
         prevBtn.disabled = currentSlide === 1;
         nextBtn.disabled = currentSlide === totalSlides;
       }
 
       function changeSlide(direction) {
-        currentSlide += direction;
-        showSlide(currentSlide);
+        showSlide(currentSlide + direction);
       }
 
       // Keyboard navigation
